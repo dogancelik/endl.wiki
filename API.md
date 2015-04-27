@@ -1,0 +1,46 @@
+# API
+## extactor.load(url)
+
+**Returns**: *extractorInstance*
+
+## *extractorInstance*
+
+| Function name | Returns | Info |
+| --- | --- | --- |
+| find(*query*, *options*) | *containerInstance* | Same as *querySelectorAll* |
+| findXpath(*query*, *options*) | *containerInstance* | Same as *evaluate* |
+
+## *containerInstance*
+
+| Function name | Returns | Info |
+| --- | --- | --- |
+| load(*attrName*, *options*) | *extractorInstance* | Creates an *extractorInstance* of `href()` or *attrName* of the container |
+| attr(*attrName*) | *attrInstance* | Select the attribute of the element |
+| href() | *attrInstance* | Shortcut for `attr('href')` |
+| text() | *attrInstance* | Select the text of the element |
+| index(*index*) | *containerInstance* | Selects an element from the array (if there is an array) |
+| download(*options*) | *fileInstance* | Shortcut for `href().download()` |
+
+**Notice:** It can contain more than one element, use `attr()`, `href()`, `download()` wisely. If you use `attr('href')` in a 10-element container, it will select the first element's *href*.
+
+## *attrInstance*
+
+| Function name | Returns | Info |
+| --- | --- | --- |
+| load(*options*) | *extractorInstance* | Creates an *extractorInstance* of *attrInstance*'s value  |
+| download(*options*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
+
+## *fileInstance*
+
+| Function name | Returns | Info |
+| --- | --- | --- |
+| download(*options*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
+| extract(*options*) | *fileInstance* | Extracts a ZIP file |
+| unzip(*options*) | *fileInstance* | Alias for `extract()` |
+| execute(*options*) | *fileInstance* | Executes the file |
+
+## *extractor.file(url)*
+Create a fileInstance without going through `extractor.load()`
+
+## *extractor.parse(filepath)*
+Parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
