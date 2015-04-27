@@ -1,16 +1,15 @@
-# API
-## extactor.load(url)
+# extactor.load(url)
 
 **Returns**: *extractorInstance*
 
-## *extractorInstance*
+# *extractorInstance*
 
 | Function name | Returns | Info |
 | --- | --- | --- |
 | find(*query*, *options*) | *containerInstance* | Same as *querySelectorAll* |
 | findXpath(*query*, *options*) | *containerInstance* | Same as *evaluate* |
 
-## *containerInstance*
+# *containerInstance*
 
 | Function name | Returns | Info |
 | --- | --- | --- |
@@ -23,14 +22,14 @@
 
 **Notice:** It can contain more than one element, use `attr()`, `href()`, `download()` wisely. If you use `attr('href')` in a 10-element container, it will select the first element's *href*.
 
-## *attrInstance*
+# *attrInstance*
 
 | Function name | Returns | Info |
 | --- | --- | --- |
 | load(*options*) | *extractorInstance* | Creates an *extractorInstance* of *attrInstance*'s value  |
 | download(*options*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
 
-## *fileInstance*
+# *fileInstance*
 
 | Function name | Returns | Info |
 | --- | --- | --- |
@@ -39,8 +38,8 @@
 | unzip(*options*) | *fileInstance* | Alias for `extract()` |
 | execute(*options*) | *fileInstance* | Executes the file |
 
-## *extractor.file(url)*
+# *extractor.file(url)*
 Create a fileInstance without going through `extractor.load()`
 
-## *extractor.parse(filepath)*
+# *extractor.parse(filepath)*
 Parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
