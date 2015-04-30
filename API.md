@@ -1,4 +1,4 @@
-# extactor.load(url)
+# extactor.page(url)
 
 **Returns**: *extractorInstance*
 
@@ -6,14 +6,14 @@
 
 | Function name | Returns | Info |
 | --- | --- | --- |
-| find(*query*, *options*) | *containerInstance* | Same as *querySelectorAll* |
-| findXpath(*query*, *options*) | *containerInstance* | Same as *evaluate* |
+| find(*query*, *callback*) | *containerInstance* | Same as *querySelectorAll* |
+| findXpath(*query*, *callback*) | *containerInstance* | Same as *evaluate* |
 
 # *containerInstance*
 
 | Function name | Returns | Info |
 | --- | --- | --- |
-| load(*attrName*, *options*) | *extractorInstance* | Creates an *extractorInstance* of `href()` or *attrName* of the container |
+| page(*attrName*, *options*) | *extractorInstance* | Creates an *extractorInstance* of `href()` or *attrName* of the container |
 | attr(*attrName*) | *attrInstance* | Select the attribute of the element |
 | href() | *attrInstance* | Shortcut for `attr('href')` |
 | text() | *attrInstance* | Select the text of the element |
@@ -26,20 +26,20 @@
 
 | Function name | Returns | Info |
 | --- | --- | --- |
-| load(*options*) | *extractorInstance* | Creates an *extractorInstance* of *attrInstance*'s value  |
+| page(*options*) | *extractorInstance* | Creates an *extractorInstance* of *attrInstance*'s value  |
 | download(*options*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
 
 # *fileInstance*
 
 | Function name | Returns | Info |
 | --- | --- | --- |
-| download(*options*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
-| extract(*options*) | *fileInstance* | Extracts a ZIP file |
+| download(*options*, *callback*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
+| extract(*options*, *callback*) | *fileInstance* | Extracts a ZIP file |
 | unzip(*options*) | *fileInstance* | Alias for `extract()` |
 | execute(*options*) | *fileInstance* | Executes the file |
 
 # *extractor.file(url)*
 Create a fileInstance without going through `extractor.load()`
 
-# *extractor.parse(filepath)*
-Parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
+# *extractor.load(filepath)*
+Load/parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
