@@ -1,4 +1,4 @@
-# extactor.page(url)
+# endl.page(url)
 
 **Returns**: *extractorInstance*
 
@@ -38,8 +38,8 @@
 | unzip(*options*) | *fileInstance* | Alias for `extract()` |
 | execute(*options*) | *fileInstance* | Executes the file |
 
-# *extractor.file(url)*
+# *endl.file(url)*
 Create a fileInstance without going through `extractor.load()`
 
-# *extractor.load(filepath)*
+# *endl.load(filepath)*
 Load/parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
