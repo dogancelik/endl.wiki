@@ -61,5 +61,5 @@ or in `.js` or `.coffee` script:
 ```coffee
 endl = require 'endl'
 
-endl.parse('test.cson')
+endl.load('test.cson')
 ```
