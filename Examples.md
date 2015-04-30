@@ -1,4 +1,19 @@
 ## Example #1
+Downloads PuTTY portable to the current directory.
+
+```coffee
+endl.page('http://portableapps.com/apps/internet/putty_portable')
+  .find('.sf-download a')
+  .page(pageUrlAsReferrer: true)
+  .find('.direct-download')
+  .download(pageUrlAsReferrer: true, filenameMode: { urlBasename: true })
+```
+
+If you do `load()` after *find* or *findXpath*, it will automatically load `href` attribute of the first element. (If you want to select another element, use `index()`)
+
+If you do `download()` after *find* or *findXpath*, it will automatically download `href` attribute of the first element.
+
+## Example #2
 Downloads Lame for Windows and installs it silently.
 
 ```coffee
@@ -14,7 +29,7 @@ extractor.page('http://lame.buanzo.org/')
 
 [Thanks to this blog for providing the arguments for silent install.](http://practicalschooltech.blogspot.com.tr/2013/11/silently-installing-audacity-and-lame.html)
 
-## Example #2
+## Example #3
 Downloads Request (NodeJS module) and change directory of ZIP to `request-master`, extract all JS files to `./unzip`.
 
 ```coffee
@@ -23,7 +38,7 @@ endl.file('https://github.com/request/request/archive/master.zip')
   .extract(to: './unzip', cd: 'request-master', fileGlob: '*.js', maintainEntryPath: false)
 ```
 
-## Example #3 (CSON)
+## Example #4 (CSON)
 This is just an example, you can use *JSON* too.
 
 This example will download multiple files. It will extract the first item. It will install the second item.
