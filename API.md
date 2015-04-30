@@ -39,7 +39,7 @@
 | execute(*options*) | *fileInstance* | Executes the file |
 
 # *endl.file(url)*
-Create a fileInstance without going through `extractor.load()`
+Create a fileInstance without going through `endl.page()`
 
 # *endl.load(filepath)*
 Load/parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
