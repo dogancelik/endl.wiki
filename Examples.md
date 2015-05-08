@@ -21,7 +21,7 @@ extractor.page('http://lame.buanzo.org/')
   .find('a[href^="http://lame.buanzo.org/Lame_"]')
   .download(
     pageUrlAsReferrer: true
-    fileDirectory: './downloads'
+    directory: './downloads'
     filenameMode: { urlBasename: true }
   )
   .execute(['/VERYSILENT', '/NORESTART', '/LOG'])
