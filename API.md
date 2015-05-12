@@ -35,7 +35,6 @@
 | --- | --- | --- |
 | download(*options*, *callback*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
 | extract(*options*, *callback*) | *fileInstance* | Extracts a ZIP file |
-| unzip(*options*) | *fileInstance* | Alias for `extract()` |
 | execute(*options*) | *fileInstance* | Executes the file |
 
 ## *download()* options
