@@ -1,1 +1,1 @@
-Welcome to the endl wiki!
+Welcome to the endl wiki! Check the pages on right.
