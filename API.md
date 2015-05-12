@@ -38,8 +38,16 @@
 | unzip(*options*) | *fileInstance* | Alias for `extract()` |
 | execute(*options*) | *fileInstance* | Executes the file |
 
-# *endl.file(url)*
-Create a fileInstance without going through `endl.page()`
+## *download()* options
+| Option name | Takes | Info |
+| --- | --- | --- |
+| headers | *object* | Headers for GET request |
+| pageUrlAsReferrer | *boolean* | Uses page URL as *Referer* header |
+| filenameMode | *object* | Every option under *filenameMode* is boolean: `contentDisposition, urlBasename, contentType, predefined, redirect` |
+| directory | *string* | Download directory, default is current working directory. |
+
+# *endl.file(url, pageUrl)*
+Create a fileInstance without going through `endl.page()`. *pageUrl* is optional.
 
 # *endl.load(filepath)*
 Load/parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
