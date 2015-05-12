@@ -46,6 +46,16 @@
 | filenameMode | *object* | Every option under *filenameMode* is boolean: `contentDisposition, urlBasename, contentType, predefined, redirect` |
 | directory | *string* | Download directory, default is current working directory. |
 
+## *extract()* options
+| Option name | Takes | Info |
+| --- | --- | --- |
+| to | *string* | Extraction directory. |
+| cd | *string* | Change directory of ZIP. Defaults to *false*. |
+| cdRegex | *RegExp* | Same as *cd*, defaults to *false*. |
+| fileGlob | *glob string* | Example: `*.js` will only extract `.js` files |
+| maintainEntryPath | *boolean* | Defaults to *true*. |
+| overwrite | *boolean* | Overwrite extracted files. Defaults to *true*.
+
 # *endl.file(url, pageUrl)*
 Create a fileInstance without going through `endl.page()`. *pageUrl* is optional.
 
