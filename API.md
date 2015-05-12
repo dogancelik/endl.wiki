@@ -50,7 +50,7 @@
 | --- | --- | --- |
 | to | *string* | Extraction directory. |
 | cd | *string* | Change directory of ZIP. Defaults to *false*. |
-| cdRegex | *RegExp* | Same as *cd*, defaults to *false*. |
+| cdRegex | *string* | Same as *cd* but acts like a RegExp defaults to *false*. |
 | fileGlob | *glob string* | Example: `*.js` will only extract `.js` files |
 | maintainEntryPath | *boolean* | Defaults to *true*. |
 | overwrite | *boolean* | Overwrite extracted files. Defaults to *true*.
