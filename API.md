@@ -1,4 +1,8 @@
-# endl.page(url)
+# endl.page(url, options)
+
+If *options.pageUrlAsReferrer* is true then *url* is used as Referrer, if you set something to *options.previousUrl*, it's used instead.
+
+To change headers, change *options.headers*.
 
 **Returns**: *extractorInstance*
 
