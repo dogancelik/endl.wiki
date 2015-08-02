@@ -38,43 +38,28 @@ endl.file('https://github.com/request/request/archive/master.zip')
   .extract(to: './unzip', cd: 'request-master', fileGlob: '*.js', maintainEntryPath: false)
 ```
 
-## Example #4 (CSON)
-This is just an example, you can use *JSON* too.
+## Example #4 (JSON)
+This is just an example, you can use *YAML* too.
 
-This example will download multiple files. It will extract the first item. It will install the second item.
+Create a file named `test.json`
 
-```cson
-[
-  {
-    url: 'http://www.mp3tag.de/en/download.html'
-    find: 'div.download a'
-    filenameMode: ['urlBasename', 'contentType']
-  }
-  {
-    url: 'http://slimerjs.org/download.html'
-    find: 'a.btn'
-    findIndex: 4,
-    filename: 'slimerjs.zip'
-    extract:
-      to: 'C:/slimerjs',
-      cdRegex: '^slimerjs'
-      fileGlob: '*.png'
-      maintainEntryPath: false
-  }
-  {
-    download: 'http://rammichael.com/downloads/7tt_setup.exe'
-    execute: ['/S']
-  }
-]
+```json
+{
+  "url": "http://www.mp3tag.de/en/download.html",
+  "find": "div.download a",
+  "filenameMode": ["urlBasename", "contentType"]
+}
 ```
 
-To use CSON in *endl* (if your CSON filename is `test.cson`):
-```
-endl l test.cson
-```
-or in `.js` or `.coffee` script:
+Require `endl` and parse it with `endl.load()`
+
 ```coffee
-endl = require 'endl'
+endl.load 'test.json'
+```
 
-endl.load('test.cson')
+Or just pass the JavaScript object:
+
+```coffee
+endl.load JSON.parse fs.readFileSync 'test.json'
+
 ```
