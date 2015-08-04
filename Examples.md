@@ -3,10 +3,8 @@ Downloads PuTTY portable to the current directory.
 
 ```coffee
 endl.page('http://portableapps.com/apps/internet/putty_portable')
-  .find('.sf-download a')
-  .page(pageUrlAsReferrer: true)
-  .find('.direct-download')
-  .download(pageUrlAsReferrer: true, filenameMode: { urlBasename: true })
+  .find('a.download-link')
+  .then (container) -> container.download( filenameMode: { predefined: 'putty_portable.exe' })
 ```
 
 If you do `load()` after *find* or *findXpath*, it will automatically load `href` attribute of the first element. (If you want to select another element, use `index()`)
@@ -17,14 +15,15 @@ If you do `download()` after *find* or *findXpath*, it will automatically downlo
 Downloads Lame for Windows and installs it silently.
 
 ```coffee
-extractor.page('http://lame.buanzo.org/')
+endl.page('http://lame.buanzo.org/')
   .find('a[href^="http://lame.buanzo.org/Lame_"]')
-  .download(
-    pageUrlAsReferrer: true
-    directory: './downloads'
-    filenameMode: { urlBasename: true }
-  )
-  .execute(['/VERYSILENT', '/NORESTART', '/LOG'])
+  .then (container) ->
+    container.download(
+      pageUrlAsReferrer: true
+      directory: './downloads'
+      filenameMode: { urlBasename: true }
+    )
+    .execute(['/VERYSILENT', '/NORESTART', '/LOG'])
 ```
 
 [Thanks to this blog for providing the arguments for silent install.](http://practicalschooltech.blogspot.com.tr/2013/11/silently-installing-audacity-and-lame.html)
@@ -61,5 +60,4 @@ Or just pass the JavaScript object:
 
 ```coffee
 endl.load JSON.parse fs.readFileSync 'test.json'
-
 ```
