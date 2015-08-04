@@ -10,8 +10,16 @@ To change headers, change *options.headers*.
 
 | Function name | Returns | Info |
 | --- | --- | --- |
-| find(*query*, *callback*) | *containerInstance* | Same as *querySelectorAll* |
-| findXpath(*query*, *callback*) | *containerInstance* | Same as *evaluate* |
+| find(*query*, *callback*) | *containerPromise* | Same as *querySelectorAll* |
+| findXpath(*query*, *callback*) | *containerPromise* | Same as *evaluate* |
+
+To get *containerInstance* you need to do this:
+
+```coffee
+endl.page(url)
+  .find('a') # find() returns a Promise
+  .then (containerInstance) -> # ...
+```
 
 # *containerInstance*
 
