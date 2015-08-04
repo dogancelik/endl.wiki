@@ -4,7 +4,8 @@ Downloads PuTTY portable to the current directory.
 ```coffee
 endl.page('http://portableapps.com/apps/internet/putty_portable')
   .find('a.download-link')
-  .then (container) -> container.download( filenameMode: { predefined: 'putty_portable.exe' })
+  .then (container) ->
+    container.download( filenameMode: { predefined: 'putty_portable.exe' })
 ```
 
 If you do `load()` after *find* or *findXpath*, it will automatically load `href` attribute of the first element. (If you want to select another element, use `index()`)
