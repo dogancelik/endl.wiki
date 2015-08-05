@@ -71,4 +71,4 @@ endl.page(url)
 Create a fileInstance without going through `endl.page()`. *pageUrl* is optional.
 
 # *endl.load(filepath)*
-Load/parse a `.js`, `.coffee`, `.cson`, .`json` file and run it.
+See [Parser](https://github.com/dogancelik/endl/wiki/Parser) page.
