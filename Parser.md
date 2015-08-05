@@ -45,5 +45,5 @@ You can use special variables in `directory` and `extract.to`:
 
 **Currently supported:**
 
-* `%tmpdir%` → `C:\Users\UserName\AppData\Local\Temp`
+* `%tmpdir%` → `C:\Users\UserName\AppData\Local\Temp` (this is an example, endl uses `os.tmpdir()`)
 * `%env:VARNAME%` → Output of environment variable `VARNAME`
