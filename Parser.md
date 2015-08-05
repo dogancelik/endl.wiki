@@ -8,7 +8,7 @@ You can use Parser through *endl.load()*.
 
 It accepts 3 arguments, *downloadCallback* and *extractCallback* are optional.
 
-You can pass an JavaScript object or a YAML file path or a JSON file path to *object* argument.
+You can pass a JavaScript object or a YAML file path or a JSON file path to the *object* argument.
 
 Then endl will automatically run your object or file.
 
