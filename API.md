@@ -54,7 +54,7 @@ endl.page(url)
 | --- | --- | --- |
 | headers | *object* | Headers for GET request |
 | pageUrlAsReferrer | *boolean* | Uses page URL as *Referer* header |
-| filenameMode | *object* | Every option under *filenameMode* is boolean: `contentDisposition, urlBasename, contentType, predefined, redirect` |
+| filenameMode | *object* | Every option under *filenameMode* is boolean except `predefined` is a string: `contentDisposition, urlBasename, contentType, predefined, redirect` |
 | directory | *string* | Download directory, default is current working directory. |
 
 ## *extract()* options
