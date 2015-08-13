@@ -26,9 +26,10 @@ endl.page(url)
 | Function name | Returns | Info |
 | --- | --- | --- |
 | page(*attrName*, *options*) | *extractorInstance* | Creates an *extractorInstance* of `href()` or *attrName* of the container |
-| attr(*attrName*) | *attrInstance* | Select the attribute of the element |
+| attr(*attrName*, *index*) | *attrInstance* | Select the attribute of the element |
 | href() | *attrInstance* | Shortcut for `attr('href')` |
 | text() | *attrInstance* | Select the text of the element |
+| all(*attrName*) | *array* of *attrInstance* | Returns an array of *attr(attrName)* |
 | index(*index*) | *containerInstance* | Selects an element from the array (if there is an array) |
 | download(*options*) | *fileInstance* | Shortcut for `href().download()` |
 
@@ -40,6 +41,7 @@ endl.page(url)
 | --- | --- | --- |
 | page(*options*) | *extractorInstance* | Creates an *extractorInstance* of *attrInstance*'s value  |
 | download(*options*) | *fileInstance* | Creates a *fileInstance* and downloads the link |
+| value(*newValue*) | *string* | Gets or sets attribute value of Attr instance. |
 
 # *fileInstance*
 
