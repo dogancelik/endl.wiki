@@ -8,7 +8,7 @@ endl.page('http://portableapps.com/apps/internet/putty_portable')
     container.download( filenameMode: { predefined: 'putty_portable.exe' })
 ```
 
-If you do `load()` after *find* or *findXpath*, it will automatically load `href` attribute of the first element. (If you want to select another element, use `index()`)
+If you do `page()` after *find* or *findXpath*, it will create a new *Extractor* instance with `href` attribute of the first element from the first page as the first argument. (If you want to select another element, use `index()`)
 
 If you do `download()` after *find* or *findXpath*, it will automatically download `href` attribute of the first element.
 
