@@ -23,7 +23,8 @@ I'm going to list every object property you can use in *endl.load()*
   url: # your page URL
   find: # your jQuery selector
   findIndex: # index >= 0
-  findType: # 'cheerio' or 'xpath'
+  findType: # 'cheerio' or 'xpath', default is 'cheerio'
+  then: # all options you see in root object can be used here too (this is recursive)
   attr: # which attribute of element to use - defaults to 'href'
   useText: # if this is true, it will use text() of element instead of attr()
   filename: # shortcut to filenameMode.predefined
