@@ -15,10 +15,13 @@ To change headers, change *options.headers*.
 
 To get *containerInstance* you need to do this:
 
-```coffee
-endl.page(url)
-  .find('a') # find() returns a Promise
-  .then (containerInstance) -> # ...
+```js
+endl
+  .page(url)
+  .find('a')
+  .then(function(containerInstance) {
+    // do stuff with the container here
+  });
 ```
 
 # *containerInstance*
